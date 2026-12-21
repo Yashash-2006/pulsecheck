@@ -44,7 +44,7 @@ status-page
 - Capture and commit `docs/images/dashboard.png` (and the other screenshots listed in `docs/images/README.md`) so visitors immediately see the UI without cloning.
 - Deploy a live demo (see `docs/DEPLOYMENT.md`) and paste the URL into both GitHub's **Website** field and `README.md`.
 - Keep the **Actions** badge green by fixing any CI warnings quickly.
-- Replace placeholders (`YOUR_USERNAME`, `YOUR_HANDLE`, and `security@your-domain.example.com`) with your real details.
+- Replace remaining placeholders (`YOUR_HANDLE` and `security@your-domain.example.com`) with your real details.
 
 ---
 
@@ -62,7 +62,7 @@ status-page
 >
 > Built with React, TypeScript, Vite, Express, Prisma (SQLite → Postgres in one line), Zod, and GitHub Actions CI.
 >
-> Repo: https://github.com/YOUR_USERNAME/pulsecheck
+> Repo: https://github.com/Yashash-2006/pulsecheck
 > Feedback and stars welcome!
 >
 > #webdev #typescript #react #nodejs #systemdesign #security
@@ -74,7 +74,7 @@ status-page
 First create an empty repository named **`pulsecheck`** on GitHub (do **not** initialize it with a README, `.gitignore`, or license). Then run:
 
 ```powershell
-git remote add origin https://github.com/YOUR_USERNAME/pulsecheck.git
+git remote add origin https://github.com/Yashash-2006/pulsecheck.git
 git push -u origin main
 git push --tags
 ```

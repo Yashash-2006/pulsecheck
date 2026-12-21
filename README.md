@@ -2,7 +2,7 @@
 
 Know your APIs are down before your users do — calm, self-hosted uptime monitoring with latency tracking, smart incidents, and public status pages.
 
-![CI](https://github.com/YOUR_USERNAME/pulsecheck/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Yashash-2006/pulsecheck/actions/workflows/ci.yml/badge.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](./LICENSE)
 ![Node](https://img.shields.io/badge/Node.js-20%2B-339933.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
@@ -109,7 +109,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for component details and the d
 ### 1. Clone and install dependencies
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/pulsecheck.git
+git clone https://github.com/Yashash-2006/pulsecheck.git
 cd pulsecheck
 npm install
 ```
@@ -287,4 +287,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 - LinkedIn: `https://www.linkedin.com/in/YOUR_HANDLE` *(placeholder)*
 - Portfolio: `https://your-portfolio.example.com` *(placeholder)*
-- GitHub: `https://github.com/YOUR_USERNAME` *(placeholder)*
+- GitHub: https://github.com/Yashash-2006
